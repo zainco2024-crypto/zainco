@@ -1,0 +1,6 @@
+{
+  "name": "صندوق خمايسة",
+  "description": "نظام إدارة صندوق خمايسة المالي لتتبع الوارد والصادر والسلف وأسعار الأجهزة والقطع مع نسخ احتياطية تلقائية عبر Google Drive وتصدير تقارير PDF وPNG وسجل الحركات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
